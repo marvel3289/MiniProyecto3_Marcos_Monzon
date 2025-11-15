@@ -1,0 +1,14 @@
+C:\Users\monzo\Desktop\Programacion_2\MiniProyecto3\bin\Debug\net9.0\MiniProyecto3.exe
+C:\Users\monzo\Desktop\Programacion_2\MiniProyecto3\bin\Debug\net9.0\MiniProyecto3.deps.json
+C:\Users\monzo\Desktop\Programacion_2\MiniProyecto3\bin\Debug\net9.0\MiniProyecto3.runtimeconfig.json
+C:\Users\monzo\Desktop\Programacion_2\MiniProyecto3\bin\Debug\net9.0\MiniProyecto3.dll
+C:\Users\monzo\Desktop\Programacion_2\MiniProyecto3\bin\Debug\net9.0\MiniProyecto3.pdb
+C:\Users\monzo\Desktop\Programacion_2\MiniProyecto3\obj\Debug\net9.0\MiniProyecto3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\monzo\Desktop\Programacion_2\MiniProyecto3\obj\Debug\net9.0\MiniProyecto3.AssemblyInfoInputs.cache
+C:\Users\monzo\Desktop\Programacion_2\MiniProyecto3\obj\Debug\net9.0\MiniProyecto3.AssemblyInfo.cs
+C:\Users\monzo\Desktop\Programacion_2\MiniProyecto3\obj\Debug\net9.0\MiniProyecto3.csproj.CoreCompileInputs.cache
+C:\Users\monzo\Desktop\Programacion_2\MiniProyecto3\obj\Debug\net9.0\MiniProyecto3.dll
+C:\Users\monzo\Desktop\Programacion_2\MiniProyecto3\obj\Debug\net9.0\refint\MiniProyecto3.dll
+C:\Users\monzo\Desktop\Programacion_2\MiniProyecto3\obj\Debug\net9.0\MiniProyecto3.pdb
+C:\Users\monzo\Desktop\Programacion_2\MiniProyecto3\obj\Debug\net9.0\MiniProyecto3.genruntimeconfig.cache
+C:\Users\monzo\Desktop\Programacion_2\MiniProyecto3\obj\Debug\net9.0\ref\MiniProyecto3.dll
